@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recanto Pet Shop | Carinho, Banho & Tosa e Loja</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link">
+                <img src="Pet Shop Recanto.jpg" alt="Logo Recanto Pet Shop" class="logo-img">
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Início</a>
+                <a href="#recanto">O Recanto</a>
+                <a href="#servicos">Banho & Tosa</a>
+                <a href="#loja">Loja Online</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#agendar" class="btn-agendar-top">Agendar</a>
+                <button class="cart-btn" id="openCartBtn" aria-label="Abrir Carrinho">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-pill"><i class="fas fa-bone"></i> RECANTO PET SHOP</span>
+                <h1>O cantinho preferido do seu <span>cão e do seu gato</span></h1>
+                <p>No <strong>Recanto Pet Shop</strong>, cada pet é recebido como um amigo especial. Oferecemos banho e tosa com calma, rações de qualidade, brinquedos, caminhas e tudo que deixa o dia a dia mais feliz.</p>
+                <div class="hero-buttons">
+                    <a href="#loja" class="btn btn-yellow"><i class="fas fa-store"></i> Ver Loja</a>
+                    <a href="#agendar" class="btn btn-outline-light"><i class="fas fa-calendar-check"></i> Agendar Horário</a>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80" alt="Cachorros felizes brincando" class="hero-main-img">
+                <div class="hero-floating-tag">
+                    <i class="fas fa-heart"></i>
+                    <div>
+                        <strong>Atendimento Acolhedor</strong>
+                        <span>Cães e gatos bem cuidados</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre o Recanto -->
+    <section id="recanto" class="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80" alt="Gato tranquilo no Recanto Pet Shop">
+            </div>
+            <div class="about-text">
+                <span class="section-tag">NOSSO RECANTO</span>
+                <h2>Um espaço tranquilo, seguro e cheio de afeto</h2>
+                <p>Criamos o <strong>Recanto Pet Shop</strong> para ser um lugar onde tutores confiam e os pets se sentem à vontade. Seja para um banho revigorante, escolher a ração certa ou levar um brinquedo novo para casa, estamos prontos para ajudar.</p>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Cuidado respeitoso para cães e gatos</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Variedade em nutrição, higiene e lazer</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Pedidos e agendamentos rápidos pelo WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços de Banho e Tosa -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ESTÉTICA & CUIDADO</span>
+                <h2>Banho & Tosa no Recanto</h2>
+                <p>Serviços feitos com paciência, produtos suaves e acabamento caprichado</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&q=80" alt="Banho Recanto">
+                    <div class="service-body">
+                        <h3>Banho Aconchego</h3>
+                        <p>Água na temperatura ideal, shampoo suave, secagem cuidadosa, limpeza de ouvidos e corte de unhas.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 50,00</span>
+                            <button class="btn-small" onclick="escolherServico('Banho Aconchego')">Agendar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80" alt="Tosa Higiênica e Geral">
+                    <div class="service-body">
+                        <h3>Tosa Higiênica & Completa</h3>
+                        <p>Mantém o conforto térmico e a higiene do pet no dia a dia, com tosa higiênica ou geral.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 70,00</span>
+                            <button class="btn-small" onclick="escolherServico('Tosa Higiênica & Completa')">Agendar</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&q=80" alt="Hidratação e Perfume">
+                    <div class="service-body">
+                        <h3>Hidratação & Perfumaria</h3>
+                        <p>Devolve maciez e brilho aos pelos com hidratação leve e cheirinho agradável para o seu pet.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 75,00</span>
+                            <button class="btn-small" onclick="escolherServico('Hidratação & Perfumaria')">Agendar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loja Online -->
+    <section id="loja" class="shop">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">LOJA ONLINE</span>
+                <h2>Produtos do Recanto Pet Shop</h2>
+                <p>Filtre por categoria, busque o que precisa e monte seu pedido no carrinho</p>
+            </div>
+
+            <div class="shop-toolbar">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="todos">Todos</button>
+                    <button class="filter-btn" data-category="racoes">Rações & Petiscos</button>
+                    <button class="filter-btn" data-category="brinquedos">Brinquedos & Ossos</button>
+                    <button class="filter-btn" data-category="conforto">Camas & Passeio</button>
+                    <button class="filter-btn" data-category="higiene">Higiene</button>
+                </div>
+
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Buscar produto...">
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Agendamento -->
+    <section id="agendar" class="booking">
+        <div class="container">
+            <div class="booking-box">
+                <div class="booking-text">
+                    <span class="section-tag yellow-tag">AGENDAMENTO</span>
+                    <h2>Marque o horário do seu pet</h2>
+                    <p>Preencha os dados e envie sua solicitação direto para o WhatsApp do Recanto Pet Shop.</p>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+                    <input type="text" id="tutorName" placeholder="Seu nome" required>
+                    <input type="text" id="petName" placeholder="Nome do pet (cão ou gato) e porte" required>
+                    <select id="serviceSelect" required>
+                        <option value="Banho Aconchego">Banho Aconchego</option>
+                        <option value="Tosa Higiênica & Completa">Tosa Higiênica & Completa</option>
+                        <option value="Hidratação & Perfumaria">Hidratação & Perfumaria</option>
+                    </select>
+                    <input type="date" id="bookingDate" required>
+                    <button type="submit" class="btn btn-yellow full-width">
+                        <i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="Pet Shop Recanto.jpg" alt="Recanto Pet Shop" class="footer-logo">
+                <p>Recanto Pet Shop: carinho, cuidado e bons produtos para cães e gatos todos os dias.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#recanto">O Recanto</a></li>
+                    <li><a href="#servicos">Banho & Tosa</a></li>
+                    <li><a href="#loja">Loja Online</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Rua do Recanto, 210 - Centro</p>
+                <p><i class="fas fa-phone"></i> (55) 99999-9999</p>
+                <p><i class="fas fa-clock"></i> Seg a Sáb: 08h30 às 19h00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Recanto Pet Shop. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrinho Lateral -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Carrinho Recanto</h3>
+            <button id="closeCartBtn" class="close-cart" aria-label="Fechar carrinho">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="cart-form">
+                <input type="text" id="customerName" placeholder="Seu nome completo" required>
+                <input type="text" id="customerAddress" placeholder="Endereço ou 'Retirar na loja'" required>
+                <select id="paymentMethod">
+                    <option value="PIX">Pagamento via PIX</option>
+                    <option value="Cartão">Cartão na Entrega / Loja</option>
+                    <option value="Dinheiro">Dinheiro</option>
+                </select>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button id="checkoutBtn" class="btn btn-whatsapp full-width">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Notificação Toast -->
+    <div id="toast" class="toast">Produto adicionado ao carrinho!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
